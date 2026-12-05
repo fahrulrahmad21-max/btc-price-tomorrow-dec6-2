@@ -12,7 +12,7 @@ DEFENSE_LEVEL = "$53,000"
 ROUND_CAP = "$55,000"
 
 REASON = (
-    f"The recovery from the {CRASH_LOW} low keeps buyers above "
+    f"The recovery from the {CRASH_LOW} low keeps buyers defending "
     f"{DEFENSE_LEVEL}, but Sunday's thin liquidity stalls the push "
     f"just short of the {ROUND_CAP} round level"
 )

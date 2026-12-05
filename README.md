@@ -9,10 +9,10 @@ Entry for the make.fun competition
 
 ## The call
 
-> $54,850. The recovery from the $50,990 low keeps buyers above $53,000, but Sunday's thin liquidity stalls the push just short of the $55,000 round level.
+> $54,850. The recovery from the $50,990 low keeps buyers defending $53,000, but Sunday's thin liquidity stalls the push just short of the $55,000 round level.
 
 One exact price for the Binance BTC/USDT daily close, plus one sentence of
-reasoning: the recovery from the $50,990 low keeps buyers above $53,000, but
+reasoning: the recovery from the $50,990 low keeps buyers defending $53,000, but
 Sunday's thin liquidity stalls the push just short of the $55,000 round level.
 
 ## How it works
