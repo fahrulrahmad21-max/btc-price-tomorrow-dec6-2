@@ -6,13 +6,7 @@ reasoning. The gate accepts 1 to 280 characters of UTF-8 text, so
 the text is length-checked before it is written.
 """
 
-PRICE = "$54,300"
-REASON = (
-    "The bounce off the $50,990 low is holding, buyers keep defending "
-    "$53,000, and weekend short-covering lifts the close higher"
-)
-
-LINE = f"{PRICE}. {REASON}."
+LINE = "$54,850. The recovery from the $50,990 low keeps buyers above $53,000, but Sunday's thin liquidity caps the push just under the $55,000 round level."
 
 MAX_CHARS = 280
 
